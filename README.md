@@ -12,7 +12,7 @@ I'm developing hands-on technical skills with a focus on networking, telecommuni
 |---|---|---|
 | [001 - OSPF Routing Lab](Networking/001-SPF-Routing-Lab/) | Cisco IOS, OSPF, IPv4, Packet Tracer | Completed |
 | [002 - VoIP Network Lab](Networking/002-VoIP-Network-Lab/) | Cisco CME, DHCP, SCCP, IP Telephony | Completed |
-
+| [003 - Voice & Data VLAN Lab](Networking/003-Voice-Data-VLAN-Lab/) | VLANs, 802.1Q, DHCP, VoIP, Inter-VLAN Routing | Completed |
 ## Technical Focus Areas
 
 - Network infrastructure and routing
